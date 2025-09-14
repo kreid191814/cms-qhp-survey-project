@@ -13,7 +13,6 @@ Agile project management using Jira and Confluence for the CMS QHP Survey. Inclu
 - Jira
 - Confluence
 - GitHub
-- Markdown, JSON
 
 ## 📂 Repository Contents
 - `user-stories/`: Example user stories (anonymized)
